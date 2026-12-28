@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# 旧版本备份，不需要上传到部署仓库
+*.pre-*
+data/logs/game_events_*.jsonl
